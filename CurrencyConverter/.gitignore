@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+.vs/
+*.user
+*.suo
+*.vsidx
+
+# OS-generated files
+.DS_Store
+
+*.tmp
+*.log
